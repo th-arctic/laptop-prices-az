@@ -3,6 +3,20 @@ import { prisma } from "@/lib/prisma";
 
 export async function GET(request: NextRequest) {
   try {
+    if (!process.env.DATABASE_URL) {
+      return NextResponse.json(
+        {
+          error: "DATABASE_URL not configured",
+          message: "Database connection not found. Please set up Vercel Postgres and add the DATABASE_URL environment variable.",
+          setupUrl: "https://vercel.com/docs/storage/vercel-postgres",
+          products: [],
+          pagination: { page: 1, limit: 24, total: 0, totalPages: 0 },
+          brands: [],
+        },
+        { status: 503 }
+      );
+    }
+
     const { searchParams } = new URL(request.url);
 
     const search = searchParams.get("search") || "";
@@ -82,11 +96,31 @@ export async function GET(request: NextRequest) {
       },
       brands: brandList,
     });
-  } catch (error) {
+} catch (error) {
     console.error("Products API error:", error);
+    const message = error instanceof Error ? error.message : String(error);
+    if (
+      message.includes("connection") ||
+      message.includes("connect") ||
+      message.includes("timeout") ||
+      message.includes("prisma") ||
+      message.includes("DATABASE")
+    ) {
+      return NextResponse.json(
+        {
+          error: "Database connection failed",
+          message: "Could not connect to database. Please verify DATABASE_URL is set and the database is running.",
+          products: [],
+          pagination: { page: 1, limit: 24, total: 0, totalPages: 0 },
+          brands: [],
+        },
+        { status: 503 }
+      );
+    }
     return NextResponse.json(
       { error: "Failed to fetch products" },
       { status: 500 }
     );
   }
+}
 }

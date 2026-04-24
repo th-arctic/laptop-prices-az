@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "title": "Laptop Prices",
+    "allProducts": "All Products"
+  },
+  "search": {
+    "placeholder": "Search laptops...",
+    "noResults": "No results found",
+    "results": "results",
+    "searching": "Searching..."
+  },
+  "filters": {
+    "title": "Filters",
+    "brand": "Brand",
+    "priceRange": "Price Range",
+    "minPrice": "Min price",
+    "maxPrice": "Max price",
+    "inStock": "In stock only",
+    "clearAll": "Clear All Filters",
+    "all": "All",
+    "apply": "Apply"
+  },
+  "sort": {
+    "label": "Sort by",
+    "cheapest": "Cheapest First",
+    "expensive": "Most Expensive",
+    "newest": "Newest First",
+    "alphabetical": "A to Z"
+  },
+  "product": {
+    "from": "From",
+    "oldPrice": "Was",
+    "outOfStock": "Out of Stock",
+    "inStock": "In Stock",
+    "viewStore": "View on Store",
+    "specs": "Specifications",
+    "availableIn": "Available at These Stores"
+  },
+  "specs": {
+    "processor": "Processor",
+    "ram": "RAM",
+    "storage": "Storage",
+    "screen": "Screen",
+    "graphics": "Graphics Card",
+    "os": "Operating System"
+  },
+  "stores": {
+    "kontakt": "Kontakt",
+    "bakuelectronics": "Baku Electronics",
+    "irshad": "İrşad",
+    "gamenote": "GameNote",
+    "deltastore": "Delta Store",
+    "notebooks": "Notebooks"
+  },
+  "footer": {
+    "description": "Compare the best laptop prices in Azerbaijan",
+    "lastUpdated": "Last updated"
+  },
+  "errors": {
+    "fetchFailed": "Failed to load data",
+    "retry": "Try again"
+  },
+  "language": {
+    "switch": "AZ"
+  }
+}

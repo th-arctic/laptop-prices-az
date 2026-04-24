@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "title": "Noutbuk Qiymətləri",
+    "allProducts": "Bütün Məhsullar"
+  },
+  "search": {
+    "placeholder": "Noutbuk axtarın...",
+    "noResults": "Heç bir nəticə tapılmadı",
+    "results": "nəticə",
+    "searching": "Axtarılır..."
+  },
+  "filters": {
+    "title": "Filtrlər",
+    "brand": "Brend",
+    "priceRange": "Qiymət Aralığı",
+    "minPrice": "最小价格",
+    "maxPrice": "最大价格",
+    "inStock": "Yalnız Stokda Olanlar",
+    "clearAll": "Bütün Filtrləri Təmizlə",
+    "all": "Hamısı",
+    "apply": "Tətbiq et"
+  },
+  "sort": {
+    "label": "Sıralama",
+    "cheapest": "Ən Ucuz",
+    "expensive": "Ən Bahalı",
+    "newest": "Ən Yenilər",
+    "alphabetical": "Adən A-Z"
+  },
+  "product": {
+    "from": "Qiymət",
+       "oldPrice": "Əvvəlki Qiymət",
+    "outOfStock": "Stokda Yoxdur",
+    "inStock": "Stokda Var",
+    "viewStore": "Mağazaya Bax",
+    "specs": "Xüsusiyyətlər",
+    "availableIn": "Bu Modeli Təklif Edən Mağazalar"
+  },
+  "specs": {
+    "processor": "Prosessor",
+    "ram": "RAM",
+    "storage": "Yaddaş",
+    "screen": "Ekran",
+    "graphics": "Qrafik Kart",
+    "os": "Əməliyyat Sistemi"
+  },
+  "stores": {
+    "kontakt": "Kontakt",
+    "bakuelectronics": "Baku Electronics",
+    "irshad": "İrşad",
+    "gamenote": "GameNote",
+    "deltastore": "Delta Store",
+    "notebooks": "Notebooks"
+  },
+  "footer": {
+    "description": "Azərbaycanda ən yaxşı noutbuk qiymətlərini müqayisə edin",
+    "lastUpdated": "Son yenilənmə"
+  },
+  "errors": {
+    "fetchFailed": "Məlumat yüklənə bilmədi",
+    "retry": "Yenidən cəhd edin"
+  },
+  "language": {
+    "switch": "EN"
+  }
+}

@@ -1,0 +1,57 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Store {
+  id        String    @id @default(cuid())
+  name      String
+  slug      String    @unique
+  logoUrl   String?
+  website   String
+  products  Product[]
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+}
+
+model Product {
+  id              String   @id @default(cuid())
+  store           Store    @relation(fields: [storeId], references: [id], onDelete: Cascade)
+  storeId         String
+  rawName         String
+  normalizedModel String
+  brand           String
+  price           Float
+  priceOld        Float?
+  inStock         Boolean  @default(true)
+  url             String
+  imageUrl        String?
+  specs           Json?
+  specsFlag       String   @default("ok")
+  scrapedAt       DateTime @default(now())
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@unique([storeId, rawName])
+  @@index([normalizedModel])
+  @@index([brand])
+  @@index([price])
+  @@index([scrapedAt])
+  @@index([specsFlag])
+}
+
+model ScrapeLog {
+  id        String   @id @default(cuid())
+  storeId   String
+  storeSlug String
+  status    String
+  message   String?
+  startedAt DateTime @default(now())
+  finishedAt DateTime?
+  itemsFound Int      @default(0)
+  itemsFlagged Int     @default(0)
+}
